@@ -1,8 +1,8 @@
-massage "Привет, студенты!"
+massage "Привет, всем!"
 print(massage)
 
-result = 2 + 2
-print(result)o
+result = 3 - 2
+print(result)
 
 
 
